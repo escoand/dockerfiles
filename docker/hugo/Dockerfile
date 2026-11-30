@@ -1,4 +1,4 @@
-FROM ghcr.io/gohugoio/hugo:v0.170.1 AS builder
+FROM ghcr.io/gohugoio/hugo:v0.171.0 AS builder
 
 ARG REPO_URL
 ARG REPO_BRANCH
