@@ -14,7 +14,7 @@ EnvironmentFile=/var/mnt/data/%N.env
 HealthCmd=["curl","-fsS","http://localhost"]
 HealthLogDestination=events_logger
 HealthOnFailure=kill
-Image=docker.io/wordpress:7.1-apache
+Image=docker.io/wordpress:7.2-apache
 Label=caddy={$DOMAIN_%i}
 Label=caddy.reverse_proxy={{upstreams}}
 Label=dev.dozzle.group=sites
